@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Playwright outputs & reports
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+**/playwright-report/
+**/test-results/
+**/blob-report/
+**/playwright/.cache/
+
+# WebdriverIO & Appium outputs
+allure-results/
+allure-report/
+screenshots/
+logs/
+errorShots/
+**/allure-results/
+**/allure-report/
+**/screenshots/
+**/logs/
+**/errorShots/
+*.log
+npm-debug.log*
+
+# Mobile application binaries (never commit large binaries)
+apps/*.apk
+apps/*.ipa
+apps/*.app
+**/*.apk
+**/*.ipa
+
+# TypeScript build outputs
+dist/
+build/
+*.tsbuildinfo
+**/dist/
+**/build/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+tmp/
+*.tmp
+~$*.xlsx

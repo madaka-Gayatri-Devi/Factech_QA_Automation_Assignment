@@ -1,0 +1,19 @@
+{
+  "name": "factech-api-automation",
+  "version": "1.0.0",
+  "description": "API Test Automation Framework using Playwright Native APIRequestContext, TypeScript, and Service Classes for DummyJSON",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:auth": "playwright test tests/auth.spec.ts",
+    "test:products": "playwright test tests/products.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.3"
+  }
+}
