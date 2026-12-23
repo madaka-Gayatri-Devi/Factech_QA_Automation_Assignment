@@ -249,12 +249,12 @@ git add .
 git status   # Confirm node_modules, .env, reports, and APKs are ignored
 git commit -m "Initial commit: Complete Factech QA Automation Assignment"
 git branch -M main
-git remote add origin https://github.com/<your-username>/Factech_QA_Automation_Assignment.git
+git remote add origin https://github.com/<madaka-Gayatri-Devi>/Factech_QA_Automation_Assignment.git
 git push -u origin main
 ```
 
 3. Open the repository URL in an incognito browser tab to confirm it is **Public** and displays all four folders (`Web_UI_Automation`, `Mobile_App_Automation`, `API_Automation`, `Manual_Test_Cases`), `README.md`, `.gitignore`, and `LICENSE`.
-4. Submit `https://github.com/<your-username>/Factech_QA_Automation_Assignment` through **Internshala**.
+4. Submit `https://github.com/<madaka-Gayatri-Devi>/Factech_QA_Automation_Assignment` through **Internshala**.
 
 ---
 
